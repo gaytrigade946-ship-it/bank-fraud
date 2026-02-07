@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protect Yourself from Bank Fraud - Learn & Detect</title>
+    <link rel="stylesheet" href="bank-fraud-protect.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="icon">🏦</span>
+                <span>BankShield Pro</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#modules" class="nav-link">Learn</a></li>
+                <li><a href="#protection" class="nav-link">Protection</a></li>
+                <li><a href="#simulator" class="nav-link">Test Your Skills</a></li>
+                <li><a href="#emergency" class="nav-link">Emergency</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-wrapper">
+            <div class="hero-text">
+                <h1>Protect Yourself from Bank Fraud</h1>
+                <p>Learn to identify, prevent, and report bank frauds with our comprehensive guide</p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary" onclick="document.getElementById('modules').scrollIntoView({behavior:'smooth'})">Start Learning</button>
+                    <button class="btn btn-secondary" onclick="document.getElementById('simulator').scrollIntoView({behavior:'smooth'})">Test Your Knowledge</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="shield-animation">🛡️</div>
+                <div class="lock-icon">🔒</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Stats -->
+    <section class="stats">
+        <div class="container">
+            <div class="stat-item">
+                <h3>₹50,000 Cr+</h3>
+                <p>Annual Fraud Loss in India</p>
+            </div>
+            <div class="stat-item">
+                <h3>5 Million+</h3>
+                <p>Fraud Cases Reported Yearly</p>
+            </div>
+            <div class="stat-item">
+                <h3>95%</h3>
+                <p>Preventable with Awareness</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Modules -->
+    <section id="modules" class="modules">
+        <div class="container">
+            <h2>Bank Fraud Types & Prevention</h2>
+            <p class="section-subtitle">Master these essential topics to stay safe</p>
+            
+            <div class="modules-grid">
+                <!-- Module 1: Phishing -->
+                <div class="module-card">
+                    <div class="module-header">
+                        <span class="module-icon">📧</span>
+                        <span class="badge beginner">Beginner</span>
+                    </div>
+                    <h3>Email Phishing</h3>
+                    <p>Recognize fake bank emails and SMS that trick you into sharing sensitive information</p>
+                    <div class="topics-list">
+                        <p>• Fake email addresses</p>
+                        <p>• Urgent action messages</p>
+                        <p>• Suspicious links</p>
+                        <p>• Impersonation tactics</p>
+                    </div>
+                    <button class="btn-explore" onclick="openModuleDetail('phishing')">Learn More</button>
+                </div>
+
+                <!-- Module 2: Card Fraud -->
+                <div class="module-card">
+                    <div class="module-header">
+                        <span class="module-icon">💳</span>
+                        <span class="badge beginner">Beginner</span>
+                    </div>
+                    <h3>Card & ATM Fraud</h3>
+                    <p>Protect your debit and credit cards from skimming, cloning, and unauthorized usage</p>
+                    <div class="topics-list">
+                        <p>• Card skimming devices</p>
+                        <p>• PIN protection</p>
+                        <p>• Card cloning</p>
+                        <p>• Contactless fraud</p>
+                    </div>
+                    <button class="btn-explore" onclick="openModuleDetail('card')">Learn More</button>
+                </div>
+
+                <!-- Module 3: UPI Fraud -->
+                <div class="module-card">
+                    <div class="module-header">
+                        <span class="module-icon">📱</span>
+                        <span class="badge intermediate">Intermediate</span>
+                    </div>
+                    <h3>UPI & Digital Payment Fraud</h3>
+                    <p>Stay safe with mobile banking and avoid UPI scams, fake payment requests, and QR code frauds</p>
+                    <div class="topics-list">
+                        <p>• Fake QR codes</p>
+                        <p>• Reverse payment scams</p>
+                        <p>• Request approval frauds</p>
+                        <p>• OTP theft</p>
+                    </div>
+                    <button class="btn-explore" onclick="openModuleDetail('upi')">Learn More</button>
+                </div>
+
+                <!-- Module 4: Online Banking -->
+                <div class="module-card">
+                    <div class="module-header">
+                        <span class="module-icon">💻</span>
+                        <span class="badge beginner">Beginner</span>
+                    </div>
+                    <h3>Online Banking Threats</h3>
+                    <p>Secure your online banking experience from malware, fake websites, and password theft</p>
+                    <div class="topics-list">
+                        <p>• Fake banking websites</p>
+                        <p>• Credential theft</p>
+                        <p>• Malware risks</p>
+                        <p>• Session hijacking</p>
+                    </div>
+                    <button class="btn-explore" onclick="openModuleDetail('online')">Learn More</button>
+                </div>
+
+                <!-- Module 5: Social Engineering -->
+                <div class="module-card">
+                    <div class="module-header">
+                        <span class="module-icon">☎️</span>
+                        <span class="badge intermediate">Intermediate</span>
+                    </div>
+                    <h3>Social Engineering & Calls</h3>
+                    <p>Identify and resist manipulation tactics used by fraudsters pretending to be bank officials</p>
+                    <div class="topics-list">
+                        <p>• Fake bank calls</p>
+                        <p>• Trust manipulation</p>
+                        <p>• Information extraction</p>
+                        <p>• Authority impersonation</p>
+                    </div>
+                    <button class="btn-explore" onclick="openModuleDetail('social')">Learn More</button>
+                </div>
+
+                <!-- Module 6: Account Security -->
+                <div class="module-card">
+                    <div class="module-header">
+                        <span class="module-icon">🔐</span>
+                        <span class="badge advanced">Advanced</span>
+                    </div>
+                    <h3>Account Security & Recovery</h3>
+                    <p>Secure your account, implement best practices, and recover if compromised</p>
+                    <div class="topics-list">
+                        <p>• Strong passwords</p>
+                        <p>• Two-factor authentication</p>
+                        <p>• Account monitoring</p>
+                        <p>• Recovery procedures</p>
+                    </div>
+                    <button class="btn-explore" onclick="openModuleDetail('security')">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Protection Tips Section -->
+    <section id="protection" class="protection">
+        <div class="container">
+            <h2>Your Bank Fraud Protection Checklist</h2>
+            <p class="section-subtitle">Essential Do's and Don'ts for Banking Safety</p>
+            
+            <div class="protection-cards-grid">
+                <!-- DO'S Card 1 -->
+                <div class="protection-card do-card">
+                    <div class="card-header do-header">
+                        <span class="card-icon">✅</span>
+                        <h3>DO'S - Passwords & Access</h3>
+                    </div>
+                    <ul class="protection-list">
+                        <li>✓ Use strong, unique passwords</li>
+                        <li>✓ Enable two-factor authentication</li>
+                        <li>✓ Keep passwords in secure password manager</li>
+                        <li>✓ Change password if account feels compromised</li>
+                    </ul>
+                </div>
+
+                <!-- DO'S Card 2 -->
+                <div class="protection-card do-card">
+                    <div class="card-header do-header">
+                        <span class="card-icon">✅</span>
+                        <h3>DO'S - Transaction Safety</h3>
+                    </div>
+                    <ul class="protection-list">
+                        <li>✓ Verify URLs before clicking links</li>
+                        <li>✓ Cover PIN while entering at ATM</li>
+                        <li>✓ Check statements regularly (weekly)</li>
+                        <li>✓ Confirm receiver details before sending money</li>
+                    </ul>
+                </div>
+
+                <!-- DO'S Card 3 -->
+                <div class="protection-card do-card">
+                    <div class="card-header do-header">
+                        <span class="card-icon">✅</span>
+                        <h3>DO'S - Device & Network</h3>
+                    </div>
+                    <ul class="protection-list">
+                        <li>✓ Use official bank apps only</li>
+                        <li>✓ Keep devices updated with latest patches</li>
+                        <li>✓ Use secured WiFi for banking</li>
+                        <li>✓ Install reliable antivirus software</li>
+                    </ul>
+                </div>
+
+                <!-- DO'S Card 4 -->
+                <div class="protection-card do-card">
+                    <div class="card-header do-header">
+                        <span class="card-icon">✅</span>
+                        <h3>DO'S - Emergency Response</h3>
+                    </div>
+                    <ul class="protection-list">
+                        <li>✓ Call bank using official number immediately</li>
+                        <li>✓ Report suspicious activity without delay</li>
+                        <li>✓ File FIR if money is defrauded</li>
+                        <li>✓ Document all evidence and communications</li>
+                    </ul>
+                </div>
+
+                <!-- DON'T'S Card 1 -->
+                <div class="protection-card dont-card">
+                    <div class="card-header dont-header">
+                        <span class="card-icon">❌</span>
+                        <h3>DON'T'S - Sensitive Information</h3>
+                    </div>
+                    <ul class="protection-list">
+                        <li>✗ Share OTP, CVV, or PIN with anyone</li>
+                        <li>✗ Give bank details to unsolicited callers</li>
+                        <li>✗ Share passwords or login credentials</li>
+                        <li>✗ Reveal account balance to strangers</li>
+                    </ul>
+                </div>
+
+                <!-- DON'T'S Card 2 -->
+                <div class="protection-card dont-card">
+                    <div class="card-header dont-header">
+                        <span class="card-icon">❌</span>
+                        <h3>DON'T'S - Suspicious Activities</h3>
+                    </div>
+                    <ul class="protection-list">
+                        <li>✗ Click links in unsolicited SMS/emails</li>
+                        <li>✗ Download files from unknown sources</li>
+                        <li>✗ Trust unsolicited calls claiming to be banks</li>
+                        <li>✗ Use public WiFi for banking transactions</li>
+                    </ul>
+                </div>
+
+                <!-- DON'T'S Card 3 -->
+                <div class="protection-card dont-card">
+                    <div class="card-header dont-header">
+                        <span class="card-icon">❌</span>
+                        <h3>DON'T'S - Card & Device Safety</h3>
+                    </div>
+                    <ul class="protection-list">
+                        <li>✗ Use same password for multiple accounts</li>
+                        <li>✗ Leave card unattended during payment</li>
+                        <li>✗ Use ATMs in secluded or dark areas</li>
+                        <li>✗ Write PIN/CVV on card or paper</li>
+                    </ul>
+                </div>
+
+                <!-- DON'T'S Card 4 -->
+                <div class="protection-card dont-card">
+                    <div class="card-header dont-header">
+                        <span class="card-icon">❌</span>
+                        <h3>DON'T'S - Security Warnings</h3>
+                    </div>
+                    <ul class="protection-list">
+                        <li>✗ Ignore security warnings on websites</li>
+                        <li>✗ Share bank details on social media</li>
+                        <li>✗ Delay reporting suspicious transactions</li>
+                        <li>✗ Approve requests you don't recognize</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fraud Detection Simulator -->
+    <section id="simulator" class="simulator">
+        <div class="container">
+            <h2>Test Your Fraud Detection Skills</h2>
+            <p class="section-subtitle">Can you spot the fake message?</p>
+
+            <div class="simulator-grid">
+                <!-- Case Study 1 -->
+                <div class="case-study">
+                    <h3>Case 1: Email</h3>
+                    <div class="fake-message">
+                        <p><strong>From:</strong> security-alert@paypal-bank.com</p>
+                        <p><strong>Subject:</strong> ⚠️ URGENT: Verify Your Account NOW</p>
+                        <p style="margin: 15px 0;">Dear Customer,</p>
+                        <p>Your account has been locked due to unusual activity. Click here immediately to verify: <a href="#" style="color: red;">www.paypal-bank-secure.com/verify</a></p>
+                        <p>Do not ignore this message!</p>
+                        <p style="margin-top: 15px;"><strong>- Bank Security Team</strong></p>
+                    </div>
+                    <div class="analysis-buttons">
+                        <button class="btn-fake" onclick="showAnalysis('Real! Banks always verify your account', false)">Real</button>
+                        <button class="btn-real" onclick="showAnalysis('FAKE! Real banks never ask for verification via email links', true)">Fake</button>
+                    </div>
+                    <div id="analysis-1" class="analysis"></div>
+                </div>
+
+                <!-- Case Study 2 -->
+                <div class="case-study">
+                    <h3>Case 2: SMS</h3>
+                    <div class="fake-message">
+                        <p><strong>From:</strong> +91-1800-BANK</p>
+                        <p style="margin: 15px 0;">Hi, your card (****1234) has been used at ATM in Delhi. If not authorized, call 1800-425-4255 (Our Official Number)</p>
+                        <p>Do not reply to this message.</p>
+                    </div>
+                    <div class="analysis-buttons">
+                        <button class="btn-fake" onclick="showAnalysis('FAKE! This could be a scam to get you to call a fraud number', false)">Fake</button>
+                        <button class="btn-real" onclick="showAnalysis('Real! Banks send authentic alerts with official numbers', true)">Real</button>
+                    </div>
+                    <div id="analysis-2" class="analysis"></div>
+                </div>
+
+                <!-- Case Study 3 -->
+                <div class="case-study">
+                    <h3>Case 3: Call</h3>
+                    <div class="fake-message">
+                        <p><strong>Caller Says:</strong> "Hello, I'm calling from SBI Security. Your account has been compromised. Please give me your account number and password to verify."</p>
+                    </div>
+                    <div class="analysis-buttons">
+                        <button class="btn-fake" onclick="showAnalysis('FAKE! Banks NEVER ask for passwords or sensitive info on phone calls', true)">Fake</button>
+                        <button class="btn-real" onclick="showAnalysis('Real! This is standard bank procedure', false)">Real</button>
+                    </div>
+                    <div id="analysis-3" class="analysis"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Response Section -->
+    <section id="emergency" class="emergency">
+        <div class="container">
+            <h2>If You've Been Defrauded</h2>
+            <p class="section-subtitle">Take these steps immediately</p>
+
+            <div class="steps-timeline">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Contact Your Bank</h3>
+                    <p>Call your bank immediately on their official number. Don't use numbers from SMS or email.</p>
+                    <p class="example">📞 Use the number on your passbook or official website</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Block Your Cards</h3>
+                    <p>Request immediate block of debit/credit cards used in fraudulent transactions.</p>
+                    <p class="example">💳 Ask for emergency card replacement</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Register FIR</h3>
+                    <p>File a First Information Report at your nearest police station or cyber cell.</p>
+                    <p class="example">🚔 Ask for cybercrime/bank fraud section</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Report Online</h3>
+                    <p>Report to National Cyber Crime Reporting Portal and relevant authorities.</p>
+                    <p class="example">🌐 Visit cybercrime.gov.in</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <h3>Monitor Account</h3>
+                    <p>Keep monitoring your account and credit reports for fraudulent activity.</p>
+                    <p class="example">📊 Check credit score and history</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">6</div>
+                    <h3>Document Everything</h3>
+                    <p>Keep records of all communications, transactions, and complaints filed.</p>
+                    <p class="example">📄 Save all evidence in safe place</p>
+                </div>
+            </div>
+
+            <div class="helpline-box">
+                <h3>Emergency Contacts</h3>
+                <div class="contacts-grid">
+                    <div class="contact">
+                        <p><strong>National Cybercrime Helpline:</strong></p>
+                        <p style="font-size: 20px; color: #e74c3c; font-weight: bold;">1930</p>
+                    </div>
+                    <div class="contact">
+                        <p><strong>RBI Customer Grievance Redressal:</strong></p>
+                        <p style="font-size: 20px; color: #e74c3c; font-weight: bold;">1800-425-4045</p>
+                    </div>
+                    <div class="contact">
+                        <p><strong>Cyber Complaint Portal:</strong></p>
+                        <p><a href="https://cybercrime.gov.in" target="_blank">cybercrime.gov.in</a></p>
+                    </div>
+                    <div class="contact">
+                        <p><strong>Police Complaint:</strong></p>
+                        <p style="font-size: 20px; color: #e74c3c; font-weight: bold;">100 / 112</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Q: How do I know if a bank email is real?</h3>
+                    <p>A: Real banks use official email domains (e.g., @sbi.co.in). Check the sender's email address carefully. Never click links in emails - instead, go to the bank's official website directly.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: Is my UPI account secure?</h3>
+                    <p>A: UPI is secure if used properly. Never share your UPI PIN, don't scan unknown QR codes, and always verify the payment details before confirming.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: What's the difference between OTP and CVV?</h3>
+                    <p>A: OTP (One-Time Password) is a temporary code sent to your phone/email for verification. CVV is the 3-digit code on your card. NEVER share either with anyone.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: How often should I check my bank statements?</h3>
+                    <p>A: Check your account activity at least weekly. Most frauds are detected within 2-3 days if you monitor regularly. Report suspicious transactions immediately.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: Can my password be stolen through phishing?</h3>
+                    <p>A: Yes. Phishing emails often have fake login pages. Always verify URLs, enable 2FA, and never enter credentials on suspicious websites.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: What should I do if my card is lost?</h3>
+                    <p>A: Contact your bank immediately on their official number (not from SMS). Ask to block the card and order a replacement. Monitor transactions closely.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Module Details Modal -->
+    <div id="moduleModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModuleDetail()">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About BankShield</h3>
+                    <p>Educational platform dedicated to spreading bank fraud awareness and promoting financial security literacy.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#modules">Learn</a></li>
+                        <li><a href="#protection">Protection</a></li>
+                        <li><a href="#emergency">Emergency</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Emergency</h3>
+                    <p>📞 Cybercrime Helpline: <strong>1930</strong></p>
+                    <p>🌐 <a href="https://cybercrime.gov.in" target="_blank">cybercrime.gov.in</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 BankShield Pro - Protect Yourself from Bank Fraud | Educational Initiative</p>
+                <p>Disclaimer: This is an educational platform. Always verify official information with your bank.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="bank-fraud-protect.js"></script>
+</body>
+</html>

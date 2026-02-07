@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cybersecurity Essentials - Learn & Practice</title>
+    <link rel="stylesheet" href="cyber-security.css">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <span class="icon">🔐</span>
+                <span>CyberShield Academy</span>
+            </div>
+            <div class="menu">
+                <a href="#home">Home</a>
+                <a href="#courses">Courses</a>
+                <a href="#practice">Practice</a>
+                <a href="#resources">Resources</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Banner -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Master Cybersecurity</h1>
+            <p>Learn essential digital security skills to protect yourself and your business</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="document.getElementById('courses').scrollIntoView({behavior:'smooth'})">Start Learning</button>
+                <button class="btn-secondary" onclick="document.getElementById('practice').scrollIntoView({behavior:'smooth'})">Take a Quiz</button>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="animated-shield">🛡️</div>
+        </div>
+    </section>
+
+    <!-- Stats Banner -->
+    <section class="stats-banner">
+        <div class="stat">
+            <h3>1.5M</h3>
+            <p>Cyberattacks Daily</p>
+        </div>
+        <div class="stat">
+            <h3>$6.9T</h3>
+            <p>Global Cybercrime Cost</p>
+        </div>
+        <div class="stat">
+            <h3>88%</h3>
+            <p>Preventable with Education</p>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses-section">
+        <h2>Featured Courses</h2>
+        <div class="courses-grid">
+            <!-- Course 1 -->
+            <div class="course-card">
+                <div class="course-header">
+                    <span class="course-icon">🔑</span>
+                    <span class="difficulty">Beginner</span>
+                </div>
+                <h3>Password Security</h3>
+                <p>Create strong passwords and manage credentials effectively</p>
+                <ul class="topics">
+                    <li>✓ Strong password rules</li>
+                    <li>✓ Password managers</li>
+                    <li>✓ Multi-factor authentication</li>
+                </ul>
+                <button class="btn-learn">Learn More</button>
+            </div>
+
+            <!-- Course 2 -->
+            <div class="course-card">
+                <div class="course-header">
+                    <span class="course-icon">🎣</span>
+                    <span class="difficulty">Beginner</span>
+                </div>
+                <h3>Phishing Detection</h3>
+                <p>Identify and avoid phishing attacks and social engineering</p>
+                <ul class="topics">
+                    <li>✓ Email red flags</li>
+                    <li>✓ Fake websites</li>
+                    <li>✓ Social engineering tactics</li>
+                </ul>
+                <button class="btn-learn">Learn More</button>
+            </div>
+
+            <!-- Course 3 -->
+            <div class="course-card">
+                <div class="course-header">
+                    <span class="course-icon">📡</span>
+                    <span class="difficulty">Intermediate</span>
+                </div>
+                <h3>Network Security</h3>
+                <p>Secure your network and protect against unauthorized access</p>
+                <ul class="topics">
+                    <li>✓ Firewalls & VPNs</li>
+                    <li>✓ Encryption basics</li>
+                    <li>✓ Secure WiFi setup</li>
+                </ul>
+                <button class="btn-learn">Learn More</button>
+            </div>
+
+            <!-- Course 4 -->
+            <div class="course-card">
+                <div class="course-header">
+                    <span class="course-icon">🦠</span>
+                    <span class="difficulty">Beginner</span>
+                </div>
+                <h3>Malware Protection</h3>
+                <p>Understand and defend against malware, viruses, and ransomware</p>
+                <ul class="topics">
+                    <li>✓ Malware types</li>
+                    <li>✓ Antivirus tools</li>
+                    <li>✓ Safe browsing habits</li>
+                </ul>
+                <button class="btn-learn">Learn More</button>
+            </div>
+
+            <!-- Course 5 -->
+            <div class="course-card">
+                <div class="course-header">
+                    <span class="course-icon">📱</span>
+                    <span class="difficulty">Beginner</span>
+                </div>
+                <h3>Mobile Security</h3>
+                <p>Protect your smartphones and tablets from cyber threats</p>
+                <ul class="topics">
+                    <li>✓ App security</li>
+                    <li>✓ Permission management</li>
+                    <li>✓ Lost device protection</li>
+                </ul>
+                <button class="btn-learn">Learn More</button>
+            </div>
+
+            <!-- Course 6 -->
+            <div class="course-card">
+                <div class="course-header">
+                    <span class="course-icon">💼</span>
+                    <span class="difficulty">Advanced</span>
+                </div>
+                <h3>Business Security</h3>
+                <p>Enterprise security practices and compliance standards</p>
+                <ul class="topics">
+                    <li>✓ Data protection laws</li>
+                    <li>✓ Incident response</li>
+                    <li>✓ Security policies</li>
+                </ul>
+                <button class="btn-learn">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Quiz Section -->
+    <section id="practice" class="quiz-section">
+        <h2>Test Your Knowledge</h2>
+        <div class="quiz-container">
+            <div class="quiz-card">
+                <h3>Quick Security Quiz</h3>
+                <div id="quiz-content" class="quiz-content">
+                    <div class="question">
+                        <p><strong>Q1: What should you do if you receive a suspicious email?</strong></p>
+                        <div class="options">
+                            <label><input type="radio" name="q1"> Click the link to verify</label>
+                            <label><input type="radio" name="q1"> Report and delete it</label>
+                            <label><input type="radio" name="q1"> Share with friends</label>
+                            <label><input type="radio" name="q1"> Reply with your password</label>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <p><strong>Q2: How often should you change your passwords?</strong></p>
+                        <div class="options">
+                            <label><input type="radio" name="q2"> Every 3 months</label>
+                            <label><input type="radio" name="q2"> Only when compromised</label>
+                            <label><input type="radio" name="q2"> Never</label>
+                            <label><input type="radio" name="q2"> Every year</label>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <p><strong>Q3: What is a strong password?</strong></p>
+                        <div class="options">
+                            <label><input type="radio" name="q3"> Your birthday (12345678)</label>
+                            <label><input type="radio" name="q3"> A mix of uppercase, lowercase, numbers, and symbols</label>
+                            <label><input type="radio" name="q3"> Your pet's name</label>
+                            <label><input type="radio" name="q3"> Your username repeated</label>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <p><strong>Q4: What does VPN stand for?</strong></p>
+                        <div class="options">
+                            <label><input type="radio" name="q4"> Virtual Protected Network</label>
+                            <label><input type="radio" name="q4"> Very Private Node</label>
+                            <label><input type="radio" name="q4"> Virtual Private Network</label>
+                            <label><input type="radio" name="q4"> Verified Personal Network</label>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <p><strong>Q5: Which is NOT a good security practice?</strong></p>
+                        <div class="options">
+                            <label><input type="radio" name="q5"> Using public WiFi for banking</label>
+                            <label><input type="radio" name="q5"> Enabling two-factor authentication</label>
+                            <label><input type="radio" name="q5"> Keeping software updated</label>
+                            <label><input type="radio" name="q5"> Using strong passwords</label>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn-submit" onclick="submitQuiz()">Submit Quiz</button>
+                <div id="quiz-result"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="resources-section">
+        <h2>Learning Resources</h2>
+        <div class="resources-grid">
+            <div class="resource-card">
+                <h3>📚 E-Books</h3>
+                <p>Download comprehensive cybersecurity guides and handbooks</p>
+                <button class="btn-secondary">Download</button>
+            </div>
+            <div class="resource-card">
+                <h3>🎥 Video Tutorials</h3>
+                <p>Watch step-by-step videos on security best practices</p>
+                <button class="btn-secondary">Watch Now</button>
+            </div>
+            <div class="resource-card">
+                <h3>🔗 Tools & Software</h3>
+                <p>Access recommended cybersecurity tools and applications</p>
+                <button class="btn-secondary">Explore</button>
+            </div>
+            <div class="resource-card">
+                <h3>📋 Checklist</h3>
+                <p>Personal security audit checklist to improve your safety</p>
+                <button class="btn-secondary">Get Checklist</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Need Help?</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>Report a Security Issue</h3>
+                <p>Found a security vulnerability? Report it responsibly.</p>
+                <p>📧 security@cybershield.edu</p>
+                <p>🔗 <a href="#">Responsible Disclosure</a></p>
+            </div>
+            <div class="contact-info">
+                <h3>Get Support</h3>
+                <p>Have questions? Contact our support team.</p>
+                <p>📞 +1-800-CYBER-HELP</p>
+                <p>💬 Live Chat Available</p>
+            </div>
+            <div class="contact-info">
+                <h3>Emergency Resources</h3>
+                <p>Experiencing a cyberattack?</p>
+                <p>🔗 <a href="#">Incident Response Guide</a></p>
+                <p>📱 24/7 Helpline Available</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 CyberShield Academy. All rights reserved. | Educational Platform</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="cyber-security.js"></script>
+</body>
+</html>

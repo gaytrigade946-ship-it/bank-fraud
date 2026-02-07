@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Fraud Detection System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Login Page -->
+    <div id="loginPage" class="page active">
+        <div class="login-container">
+            <div class="login-box">
+                <h1>Bank Fraud Detection System</h1>
+                <p class="subtitle">Secure Financial Monitoring</p>
+                
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username" placeholder="Enter username" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Enter password" required>
+                    </div>
+                    
+                    <button type="submit" class="btn-login">Login</button>
+                </form>
+                
+                <div class="demo-creds">
+                    <p><strong>Demo Credentials:</strong></p>
+                    <p>Username: <code>admin</code></p>
+                    <p>Password: <code>admin123</code></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Page -->
+    <div id="dashboardPage" class="page">
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h2>BFDS</h2>
+                <p>Fraud Detection</p>
+            </div>
+            
+            <ul class="menu">
+                <li><a href="#" onclick="showSection('dashboard')" class="menu-item active">Dashboard</a></li>
+                <li><a href="#" onclick="showSection('transactions')" class="menu-item">Transactions</a></li>
+                <li><a href="#" onclick="showSection('alerts')" class="menu-item">Alerts</a></li>
+                <li><a href="#" onclick="showSection('addTransaction')" class="menu-item">Add Transaction</a></li>
+                <li><a href="#" onclick="logout()" class="menu-item logout">Logout</a></li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            <!-- Header -->
+            <div class="header">
+                <h1>Bank Fraud Detection System</h1>
+                <div class="user-info">
+                    <span id="userDisplay">User</span>
+                    <img src="https://via.placeholder.com/40" alt="User Avatar" class="avatar">
+                </div>
+            </div>
+
+            <!-- Dashboard Section -->
+            <div id="dashboard" class="section active">
+                <div class="dashboard-header">
+                    <h2>Dashboard Overview</h2>
+                </div>
+                
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: #4CAF50;">
+                            <span>📊</span>
+                        </div>
+                        <div class="stat-details">
+                            <h3 id="totalTrans">0</h3>
+                            <p>Total Transactions</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: #f44336;">
+                            <span>⚠️</span>
+                        </div>
+                        <div class="stat-details">
+                            <h3 id="flaggedTrans">0</h3>
+                            <p>Flagged Transactions</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: #ff9800;">
+                            <span>❓</span>
+                        </div>
+                        <div class="stat-details">
+                            <h3 id="suspiciousTrans">0</h3>
+                            <p>Suspicious Transactions</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: #2196F3;">
+                            <span>💰</span>
+                        </div>
+                        <div class="stat-details">
+                            <h3 id="totalAmount">$0</h3>
+                            <p>Total Amount</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recent-activity">
+                    <h3>Recent Activities</h3>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <span class="activity-icon">✓</span>
+                            <div class="activity-text">
+                                <p><strong>System Status</strong></p>
+                                <small>All systems operational</small>
+                            </div>
+                            <span class="activity-time">Now</span>
+                        </div>
+                        <div class="activity-item">
+                            <span class="activity-icon warning">⚠</span>
+                            <div class="activity-text">
+                                <p><strong>New Alert Generated</strong></p>
+                                <small>High amount transaction detected</small>
+                            </div>
+                            <span class="activity-time">2 min</span>
+                        </div>
+                        <div class="activity-item">
+                            <span class="activity-icon">✓</span>
+                            <div class="activity-text">
+                                <p><strong>Database Sync Complete</strong></p>
+                                <small>All records updated successfully</small>
+                            </div>
+                            <span class="activity-time">5 min</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Transactions Section -->
+            <div id="transactions" class="section">
+                <div class="section-header">
+                    <h2>Transaction List</h2>
+                    <div class="search-box">
+                        <input type="text" id="searchTrans" placeholder="Search transactions...">
+                    </div>
+                </div>
+                
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Date</th>
+                                <th>Customer</th>
+                                <th>Merchant</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="transTable">
+                            <!-- Populated by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Alerts Section -->
+            <div id="alerts" class="section">
+                <div class="section-header">
+                    <h2>Fraud Alerts</h2>
+                </div>
+                
+                <div class="alerts-container" id="alertsContainer">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+
+            <!-- Add Transaction Section -->
+            <div id="addTransaction" class="section">
+                <div class="section-header">
+                    <h2>Add New Transaction</h2>
+                </div>
+                
+                <form id="addTransForm" class="form-container">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="transDate">Date</label>
+                            <input type="date" id="transDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="transCustomer">Customer Name</label>
+                            <input type="text" id="transCustomer" placeholder="Enter customer name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="transMerchant">Merchant</label>
+                            <input type="text" id="transMerchant" placeholder="Enter merchant name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="transAmount">Amount ($)</label>
+                            <input type="number" id="transAmount" placeholder="Enter amount" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="transStatus">Status</label>
+                        <select id="transStatus" required>
+                            <option value="normal">Normal</option>
+                            <option value="suspicious">Suspicious</option>
+                            <option value="flagged">Flagged</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Add Transaction</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

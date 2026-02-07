@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Fraud Awareness Portal</title>
+    <link rel="stylesheet" href="landing-styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🏦</span>
+                <span class="logo-text">Bank Fraud Awareness</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#why-section" class="nav-link">Why This Site</a></li>
+                <li><a href="#learn-section" class="nav-link">Learn</a></li>
+                <li><a href="index.html" class="nav-link login-link">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <div class="hero-illustration">
+                <div class="security-icon">🔒</div>
+            </div>
+            <h1 class="hero-title">Protect Yourself from Bank Fraud</h1>
+            <p class="hero-tagline">Learn • Detect • Protect Yourself from Online Frauds</p>
+            <p class="hero-description">
+                Master the art of identifying and preventing bank fraud. Stay secure in the digital world with our comprehensive educational resources.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="document.getElementById('learn-section').scrollIntoView({behavior: 'smooth'})">Learn More</button>
+                <button class="btn btn-secondary" onclick="window.location.href='index.html'">Get Started with System</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why This Website Section -->
+    <section id="why-section" class="why-section">
+        <div class="container">
+            <h2 class="section-title">Why Bank Fraud Awareness?</h2>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon">📊</div>
+                    <h3>Rising Threats</h3>
+                    <p>Bank fraud is increasing rapidly. Learn how to protect yourself from emerging threats and scams.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">💡</div>
+                    <h3>Knowledge is Power</h3>
+                    <p>Understanding fraud mechanisms helps you identify suspicious activities before it's too late.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">🛡️</div>
+                    <h3>Real Protection</h3>
+                    <p>Apply practical security tips to keep your bank account, cards, and digital assets safe.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">👥</div>
+                    <h3>Community Safety</h3>
+                    <p>Help others stay safe by sharing your knowledge about fraud prevention techniques.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What You Will Learn Section -->
+    <section id="learn-section" class="learn-section">
+        <div class="container">
+            <h2 class="section-title">What You Will Learn</h2>
+            <p class="section-subtitle">Master these essential topics to become fraud-aware</p>
+            
+            <!-- Interactive Flipping Cards -->
+            <div class="cards-grid">
+                <!-- Phishing Fraud Card -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="card-icon">📧</div>
+                            <h3>Phishing Fraud</h3>
+                            <p class="card-hint">Click to learn more</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Phishing Fraud</h3>
+                            <p><strong>What is it?</strong></p>
+                            <p>Fake emails, SMS, or websites that trick you into sharing sensitive information.</p>
+                            <p><strong>Example:</strong> "Verify your account - Click here" (fake link)</p>
+                            <p><strong>Safety Tip:</strong> ✓ Check sender's email address carefully<br>✓ Never click suspicious links<br>✓ Call bank directly if unsure</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- UPI Scam Card -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="card-icon">📱</div>
+                            <h3>UPI Scams</h3>
+                            <p class="card-hint">Click to learn more</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>UPI Scams</h3>
+                            <p><strong>What is it?</strong></p>
+                            <p>Fraudsters use fake payment requests or QR codes to steal money from UPI users.</p>
+                            <p><strong>Example:</strong> Fake QR code asking for "reverse payment"</p>
+                            <p><strong>Safety Tip:</strong> ✓ Never scan unknown QR codes<br>✓ Verify receiver's details<br>✓ Don't share UPI PIN with anyone</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ATM Fraud Card -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="card-icon">🏧</div>
+                            <h3>ATM Fraud</h3>
+                            <p class="card-hint">Click to learn more</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>ATM Fraud</h3>
+                            <p><strong>What is it?</strong></p>
+                            <p>Card skimming devices or fake ATMs steal your card details and PIN.</p>
+                            <p><strong>Example:</strong> Loose card reader on ATM slot</p>
+                            <p><strong>Safety Tip:</strong> ✓ Cover keypad while entering PIN<br>✓ Check for loose parts on ATM<br>✓ Use ATMs in safe locations</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fake Banking Calls Card -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="card-icon">☎️</div>
+                            <h3>Fake Banking Calls</h3>
+                            <p class="card-hint">Click to learn more</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Fake Banking Calls</h3>
+                            <p><strong>What is it?</strong></p>
+                            <p>Fraudsters impersonate bank staff to manipulate you into sharing confidential information.</p>
+                            <p><strong>Example:</strong> "Your card is blocked, verify details now"</p>
+                            <p><strong>Safety Tip:</strong> ✓ Never share OTP, PIN, or CVV<br>✓ Call bank using official number<br>✓ Banks never call asking for passwords</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Safe Banking Tips Card -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="card-icon">✅</div>
+                            <h3>Safe Banking Tips</h3>
+                            <p class="card-hint">Click to learn more</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Safe Banking Tips</h3>
+                            <p><strong>Do's:</strong></p>
+                            <p>✓ Use strong, unique passwords<br>✓ Enable two-factor authentication<br>✓ Keep software updated<br>✓ Monitor account regularly</p>
+                            <p><strong>Don'ts:</strong></p>
+                            <p>✗ Share sensitive info online<br>✗ Use public WiFi for banking<br>✗ Write down passwords<br>✗ Trust unsolicited calls</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Emergency Response Card -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="card-icon">🚨</div>
+                            <h3>If You're Scammed</h3>
+                            <p class="card-hint">Click to learn more</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>If You're Scammed</h3>
+                            <p><strong>Immediate Steps:</strong></p>
+                            <p>1. Contact your bank immediately<br>2. Block your card if needed<br>3. File police complaint (Cybercrime Helpline: 1930)<br>4. Document all evidence</p>
+                            <p><strong>Report To:</strong></p>
+                            <p>🔗 <a href="https://cybercrime.gov.in" target="_blank">cybercrime.gov.in</a><br>📞 1930 (Cybercrime Helpline)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <h2 class="section-title">By The Numbers</h2>
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-number">1 in 3</div>
+                    <div class="stat-label">People face online fraud</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">₹8,000+</div>
+                    <div class="stat-label">Average fraud amount</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">90%</div>
+                    <div class="stat-label">Can be prevented with awareness</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Protect Yourself?</h2>
+            <p>Start using our Bank Fraud Detection System to monitor transactions and learn fraud detection.</p>
+            <button class="btn btn-primary" onclick="window.location.href='index.html'">Access the System</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About</h4>
+                    <p>Bank Fraud Awareness Portal - Educating users about online banking security and fraud prevention.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#learn-section">Learn</a></li>
+                        <li><a href="index.html">System</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Emergency</h4>
+                    <p>📞 Cybercrime Helpline: <strong>1930</strong></p>
+                    <p>🔗 <a href="https://cybercrime.gov.in" target="_blank">cybercrime.gov.in</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bank Fraud Awareness Portal. All rights reserved. | Educational Project</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="landing-script.js"></script>
+</body>
+</html>
